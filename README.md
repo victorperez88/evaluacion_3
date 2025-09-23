@@ -25,3 +25,4 @@ Cada push activa el pipeline.
 Stages: Build → Unit Tests → Integration Tests → Reports (HTML + JaCoCo).
 Los fallos en pruebas o cobertura rompen la build, evitando que código defectuoso llegue a producción.
 
+
